@@ -1,0 +1,22 @@
+{
+    "name": "uix.base",
+    "displayName": "Uix Base",
+    "version": "0.0.1",
+    "unity": "2022.3",
+    "description": "game framework",
+    "author": {
+        "name": "Uix",
+        "url": ""
+    },
+    "samples": [
+     
+    ],
+    "repository": {
+        "type": "git",
+        "url": ""
+    },
+    "relatedPackages": {},
+    "dependencies": {
+       
+    }
+}

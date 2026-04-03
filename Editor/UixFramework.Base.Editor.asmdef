@@ -1,0 +1,16 @@
+{
+    "name": "UixFramework.Base.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:1c0ee78b6e4389d40a1086269d62a404"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
